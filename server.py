@@ -2,6 +2,10 @@ from flask import Flask, request, jsonify
 import datetime
 
 app = Flask(__name__)
+@app.route("/")
+def home():
+    return "Servidor de licencias activo ✅"
+
 
 licenses = {
     "ABC123": "2026-03-01"
